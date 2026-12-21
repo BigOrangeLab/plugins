@@ -7,6 +7,8 @@
     <file>./bol-split-testing</file>
     <file>./bol-easy-translations</file>
     <file>./big-orange-pardot</file>
+    <file>./bol-redirect-triage</file>
+    <file>./bol-acf-image-focal-point</file>
 
     <!-- Exclude build artifacts, deps, and VCS internals -->
     <exclude-pattern>*/vendor/*</exclude-pattern>

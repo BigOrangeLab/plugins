@@ -7,3 +7,9 @@
 [submodule "big-orange-pardot"]
 	path = big-orange-pardot
 	url = https://github.com/bigorangelab/big-orange-pardot.git
+[submodule "bol-redirect-triage"]
+	path = bol-redirect-triage
+	url = https://github.com/bigorangelab/bol-redirect-triage.git
+[submodule "bol-acf-image-focal-point"]
+	path = bol-acf-image-focal-point
+	url = https://github.com/bigorangelab/bol-acf-image-focal-point.git
