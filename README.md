@@ -14,11 +14,15 @@ A monorepo of WordPress.org plugins for Big Orange Lab.
 
 ## Plugins
 
-| Plugin                                          | GitHub                                                                                      | Description                             |
-| ----------------------------------------------- | ------------------------------------------------------------------------------------------- | --------------------------------------- |
-| [bol-split-testing](bol-split-testing/)         | [bigorangelab/bol-split-testing](https://github.com/bigorangelab/bol-split-testing)         | A/B Split Testing for WordPress.        |
-| [bol-easy-translations](bol-easy-translations/) | [bigorangelab/bol-easy-translations](https://github.com/bigorangelab/bol-easy-translations) | Easy string translations for WordPress. |
-| [big-orange-pardot](big-orange-pardot/)         | [bigorangelab/big-orange-pardot](https://github.com/bigorangelab/big-orange-pardot)         | Pardot integration for WordPress.       |
+| Plugin                                                  | GitHub                                                                                              | Description                                                   |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [bol-split-testing](bol-split-testing/)                 | [bigorangelab/bol-split-testing](https://github.com/bigorangelab/bol-split-testing)                 | A/B Split Testing for WordPress.                              |
+| [bol-easy-translations](bol-easy-translations/)         | [bigorangelab/bol-easy-translations](https://github.com/bigorangelab/bol-easy-translations)         | Easy string translations for WordPress.                       |
+| [big-orange-pardot](big-orange-pardot/)                 | [bigorangelab/big-orange-pardot](https://github.com/bigorangelab/big-orange-pardot)                 | Pardot integration for WordPress.                             |
+| [bol-redirect-triage](bol-redirect-triage/)             | [bigorangelab/bol-redirect-triage](https://github.com/bigorangelab/bol-redirect-triage)             | Triage old URLs a few at a time into Redirection redirects. ³ |
+| [bol-acf-image-focal-point](bol-acf-image-focal-point/) | [bigorangelab/bol-acf-image-focal-point](https://github.com/bigorangelab/bol-acf-image-focal-point) | Focal point picker for ACF image fields. ³                    |
+
+³ GitHub-only: not published to WordPress.org, so it is left out of the deploy, sync and asset workflows and `versions.json`.
 
 ## Repo structure
 
